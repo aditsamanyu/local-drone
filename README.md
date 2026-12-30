@@ -4,7 +4,7 @@ A tiny ESP-based indoor drone that watches over your home. Call it from any room
 
 > **Status:** Early development. The v1 frame is modelled; the features below describe the planned design.
 
-![Drone v1 frame](drone_v1.png)
+
 
 ## How it works
 
@@ -36,10 +36,40 @@ A tiny ESP-based indoor drone that watches over your home. Call it from any room
 - Model size: about 52 × 52 × 22 mm, without propellers
 - File: [`drone_v1.stl`](drone_v1.stl)
 
+## Parts list
+
+### Drone
+
+| Part | Qty |
+|---|---|
+| ESP32-C3 SuperMini with camera (camera support to be confirmed) | 1 |
+| 8 mm brushed motor | 4 |
+| Propeller to match the motors | 4 |
+| N-channel MOSFET | 4 |
+| IR receiver | 6 |
+| 100 µF capacitor | To be decided |
+| 3.7 V 500 mAh 30C Li-ion battery | 1 |
+| 1 mm board for the frame | 1 |
+| Laser distance sensor, facing down (optional) | 1 |
+
+### Each room
+
+| Part | Qty |
+|---|---|
+| IR LED | 3 |
+
+### Still to be added
+
+- IMU (gyroscope and accelerometer)
+- Flyback diode and gate resistors for each motor
+- Voltage regulator suited to the controller and camera
+- Battery charger and protection
+- Room microphone and a controller for the microphone and IR LEDs
+
 ## Roadmap
 
 - [x] First frame design
-- [x] Choose electronics (ESP board, camera, motors, battery, sensors)
+- [ ] Choose electronics (ESP board, camera, motors, battery, sensors)
 - [ ] Stable hover
 - [ ] IR position estimation
 - [ ] Camera streaming
