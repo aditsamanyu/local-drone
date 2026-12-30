@@ -42,7 +42,7 @@ A tiny ESP-based indoor drone that watches over your home. Call it from any room
 
 | Part | Qty |
 |---|---|
-| ESP32-C3 SuperMini with camera (camera support to be confirmed) | 1 |
+| XIAO ESP32S3 Sense with camera | 1 |
 | 8 mm brushed motor | 4 |
 | Propeller to match the motors | 4 |
 | N-channel MOSFET | 4 |
