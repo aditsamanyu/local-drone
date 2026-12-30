@@ -4,7 +4,7 @@ A tiny ESP-based indoor drone that watches over your home. Call it from any room
 
 > **Status:** Early development. The v1 frame is modelled; the features below describe the planned design.
 
-
+![Drone v1 frame](gal/drone_framev1_prev.png)
 
 ## How it works
 
