@@ -57,6 +57,7 @@ A tiny ESP-based indoor drone that watches over your home. Call it from any room
 | Part | Qty |
 |---|---|
 | IR LED | 3 |
+| Omnidirectional Microphone Module | 1 |
 
 ### Still to be added
 
