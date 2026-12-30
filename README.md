@@ -69,7 +69,7 @@ A tiny ESP-based indoor drone that watches over your home. Call it from any room
 ## Roadmap
 
 - [x] First frame design
-- [ ] Choose electronics (ESP board, camera, motors, battery, sensors)
+- [x] Choose electronics (ESP board, camera, motors, battery, sensors)
 - [ ] Stable hover
 - [ ] IR position estimation
 - [ ] Camera streaming
